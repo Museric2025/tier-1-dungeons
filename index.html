@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#000000">
 
-    <meta name="description" content="Tier 1 Dungeons — Making D&D make sense. Short, practical Dungeons & Dragons podcasts for beginner players. Coming soon.">
+    <meta name="description" content="Tier 1 Dungeons — Making D&D make sense. Short, practical Dungeons & Dragons podcasts for beginner players.">
 
-    <title>Tier 1 Dungeons | Coming Soon</title>
+    <title>Tier 1 Dungeons | Making D&D make sense</title>
 
     <style>
         * {
@@ -28,56 +28,79 @@
             align-items: center;
         }
 
-        main {
-            width: 100%;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
+        .container {
+            position: relative;
+            width: min(100%, 150svh);
         }
 
         .artwork {
             display: block;
             width: 100%;
-            max-height: 90svh;
-            object-fit: contain;
+            height: auto;
         }
 
-        .contact {
-            padding: 15px 10px 25px;
-            text-align: center;
-            font-family: Georgia, serif;
-            font-size: 16px;
-            letter-spacing: 1px;
+        /* Season 1 clickable banner */
+
+        .season-link {
+            position: absolute;
+            left: 19%;
+            top: 59%;
+            width: 62%;
+            height: 23%;
+            border-radius: 15px;
+            transition: box-shadow 0.25s ease;
         }
 
-        .contact a {
-            color: #c99565;
-            text-decoration: none;
-            transition: color 0.3s ease;
+        .season-link:hover,
+        .season-link:focus-visible {
+            box-shadow: 0 0 25px 5px rgba(255, 100, 0, 0.65);
+            background: rgba(255, 140, 0, 0.06);
         }
 
-        .contact a:hover {
-            color: #ffb45e;
-            text-decoration: underline;
+        /* Clickable email address */
+
+        .email-link {
+            position: absolute;
+            left: 29%;
+            top: 85.5%;
+            width: 43%;
+            height: 6%;
+            border-radius: 5px;
+            transition: background 0.25s ease;
         }
+
+        .email-link:hover,
+        .email-link:focus-visible {
+            background: rgba(255, 180, 80, 0.12);
+        }
+
     </style>
 </head>
 
 <body>
 
-    <main>
+    <main class="container">
+
         <img
             class="artwork"
             src="tier1dungeons.png"
-            alt="Tier 1 Dungeons — Making D&D make sense. Coming soon."
+            alt="Tier 1 Dungeons — Making D&D make sense."
         >
 
-        <div class="contact">
-            <a href="mailto:trevor@tier1dungeons.com">
-                trevor@tier1dungeons.com
-            </a>
-        </div>
+        <a
+            class="season-link"
+            href="season1.html"
+            aria-label="Season 1: Cantrips and First-Level Spells"
+            title="Explore Season 1"
+        ></a>
+
+        <a
+            class="email-link"
+            href="mailto:trevor@tier1dungeons.com"
+            aria-label="Email Trevor"
+            title="Contact Trevor"
+        ></a>
+
     </main>
 
 </body>
