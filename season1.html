@@ -6,6 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#000000">
 
+    <meta name="description" content="Tier 1 Dungeons Season 1. Learn D&D cantrips and first-level spells through short, practical podcast episodes using the 2024 rules.">
+
     <title>Season 1 | Tier 1 Dungeons</title>
 
     <style>
@@ -140,12 +142,21 @@
 
         .episode h3 {
             margin-top: 0;
+            margin-bottom: 5px;
             color: #eac394;
         }
 
         .episode audio {
             width: 100%;
             margin-top: 10px;
+        }
+
+        .episode iframe {
+            display: block;
+            width: 100%;
+            border: 0;
+            border-radius: 12px;
+            margin-top: 20px;
         }
 
         .empty {
@@ -169,24 +180,55 @@
             color: #ffb45e;
         }
 
+        @media (max-width: 600px) {
+
+            header {
+                padding: 30px 15px;
+            }
+
+            main {
+                padding: 20px 12px;
+            }
+
+            .spell-section {
+                padding: 15px;
+            }
+
+            .episode {
+                padding: 15px;
+            }
+
+            .navigation a {
+                padding: 10px 18px;
+            }
+        }
+
     </style>
 </head>
 
 <body>
 
     <header>
+
         <h1>Tier 1 Dungeons</h1>
-        <div class="tagline">Making D&D make sense.</div>
+
+        <div class="tagline">
+            Making D&D make sense.
+        </div>
+
         <a class="back" href="index.html">
             &larr; Return to Home
         </a>
+
     </header>
 
     <main>
 
         <div class="season-title">
 
-            <div class="season-number">Season 1</div>
+            <div class="season-number">
+                Season 1
+            </div>
 
             <h2>Cantrips &amp; First-Level Spells</h2>
 
@@ -200,9 +242,21 @@
         </div>
 
         <nav class="navigation">
-            <a href="#cantrips">Cantrips</a>
-            <a href="#first-level">First-Level Spells</a>
+
+            <a href="#cantrips">
+                Cantrips
+            </a>
+
+            <a href="#first-level">
+                First-Level Spells
+            </a>
+
         </nav>
+
+
+        <!-- ========================= -->
+        <!-- CANTRIP EPISODES          -->
+        <!-- ========================= -->
 
         <section class="spell-section" id="cantrips">
 
@@ -212,13 +266,53 @@
                 Magic without spell slots.
             </p>
 
-            <p class="empty">
-                Episodes will appear here as they are released.
-            </p>
 
-            <!-- ADD CANTRIP EPISODES HERE -->
+            <!-- EPISODE 001: MINOR ILLUSION -->
+
+            <article class="episode">
+
+                <h3>Episode 001 — Minor Illusion</h3>
+
+                <p class="subtitle">Cantrip</p>
+
+                <p>
+                    Create a mysterious sound, distract a guard,
+                    or hide inside an illusory crate. Explore how
+                    Minor Illusion works, who can cast it, and
+                    two practical ways to use it in your next adventure.
+                </p>
+
+                <iframe
+                    src="https://open.spotify.com/embed/episode/2dORcpzW7rXvR6GcCZeKRg?theme=0"
+                    width="100%"
+                    height="152"
+                    allowfullscreen
+                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+                    loading="lazy"
+                    title="Minor Illusion — Tier 1 Dungeons">
+                </iframe>
+
+                <p>
+                    <a
+                        href="https://open.spotify.com/episode/2dORcpzW7rXvR6GcCZeKRg"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        Listen on Spotify &rarr;
+                    </a>
+                </p>
+
+            </article>
+
+
+            <!-- ADD NEW CANTRIP EPISODES HERE -->
+
 
         </section>
+
+
+        <!-- ========================= -->
+        <!-- FIRST-LEVEL SPELL EPISODES -->
+        <!-- ========================= -->
 
         <section class="spell-section" id="first-level">
 
@@ -232,18 +326,27 @@
                 Episodes will appear here as they are released.
             </p>
 
+
             <!-- ADD FIRST-LEVEL SPELL EPISODES HERE -->
+
 
         </section>
 
     </main>
 
+
+    <!-- FOOTER -->
+
     <footer>
-        <p>Tier 1 Dungeons | Making D&D make sense.</p>
+
+        <p>
+            Tier 1 Dungeons | Making D&D make sense.
+        </p>
 
         <a href="mailto:trevor@tier1dungeons.com">
             trevor@tier1dungeons.com
         </a>
+
     </footer>
 
 </body>
