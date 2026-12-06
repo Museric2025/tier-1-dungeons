@@ -174,6 +174,8 @@
             margin-top: 18px;
         }
 
+        /* SPOTIFY BUTTON */
+
         .spotify-link {
             display: inline-block;
             padding: 8px 16px;
@@ -188,6 +190,24 @@
         .spotify-link:hover {
             background: #1db954;
             color: #000;
+        }
+
+        /* APPLE PODCASTS BUTTON */
+
+        .apple-link {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 1px solid #b45af2;
+            border-radius: 5px;
+            color: #b45af2;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        .apple-link:hover {
+            background: #b45af2;
+            color: #fff;
         }
 
         .empty {
@@ -210,6 +230,8 @@
         a:hover {
             color: #ffb45e;
         }
+
+        /* MOBILE LAYOUT */
 
         @media (max-width: 600px) {
 
@@ -236,6 +258,15 @@
             .navigation a {
                 padding: 10px 18px;
             }
+
+            .platform-links {
+                gap: 10px;
+            }
+
+            .spotify-link,
+            .apple-link {
+                text-align: center;
+            }
         }
 
     </style>
@@ -248,7 +279,7 @@
         <h1>Tier 1 Dungeons</h1>
 
         <div class="tagline">
-            Making D&D make sense.
+            Making D&amp;D make sense.
         </div>
 
         <a class="back" href="index.html">
@@ -348,6 +379,16 @@
 
                     </a>
 
+                    <a
+                        class="apple-link"
+                        href="https://podcasts.apple.com/us/podcast/tier-1-dungeons/id6843561320"
+                        target="_blank"
+                        rel="noopener noreferrer">
+
+                        Listen on Apple Podcasts &rarr;
+
+                    </a>
+
                 </div>
 
             </article>
@@ -384,10 +425,14 @@
     </main>
 
 
+    <!-- ========================= -->
+    <!-- FOOTER                    -->
+    <!-- ========================= -->
+
     <footer>
 
         <p>
-            Tier 1 Dungeons | Making D&D make sense.
+            Tier 1 Dungeons | Making D&amp;D make sense.
         </p>
 
         <p>
