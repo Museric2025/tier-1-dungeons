@@ -146,17 +146,48 @@
             color: #eac394;
         }
 
-        .episode audio {
-            width: 100%;
-            margin-top: 10px;
+        .audio-player {
+            margin-top: 20px;
+            padding: 15px;
+            background: #261910;
+            border: 1px solid #674023;
+            border-radius: 8px;
         }
 
-        .episode iframe {
+        .audio-label {
+            color: #eac394;
+            font-size: 14px;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        audio {
             display: block;
             width: 100%;
-            border: 0;
-            border-radius: 12px;
-            margin-top: 20px;
+            color-scheme: dark;
+        }
+
+        .platform-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .spotify-link {
+            display: inline-block;
+            padding: 8px 16px;
+            border: 1px solid #1db954;
+            border-radius: 5px;
+            color: #1db954;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.2s;
+        }
+
+        .spotify-link:hover {
+            background: #1db954;
+            color: #000;
         }
 
         .empty {
@@ -196,6 +227,10 @@
 
             .episode {
                 padding: 15px;
+            }
+
+            .audio-player {
+                padding: 10px;
             }
 
             .navigation a {
@@ -282,24 +317,38 @@
                     two practical ways to use it in your next adventure.
                 </p>
 
-                <iframe
-                    src="https://open.spotify.com/embed/episode/2dORcpzW7rXvR6GcCZeKRg?theme=0"
-                    width="100%"
-                    height="152"
-                    allowfullscreen
-                    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-                    loading="lazy"
-                    title="Minor Illusion — Tier 1 Dungeons">
-                </iframe>
+                <div class="audio-player">
 
-                <p>
+                    <div class="audio-label">
+                        LISTEN TO THE FULL EPISODE
+                    </div>
+
+                    <audio controls preload="none"
+                        aria-label="Listen to Minor Illusion">
+
+                        <source
+                            src="https://anchor.fm/s/11b10d350/podcast/play/130768826/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F416da93b-fb8f-5baf-d549-4f8bbc3d2cf8.mp3"
+                            type="audio/mpeg">
+
+                        Your browser does not support audio playback.
+
+                    </audio>
+
+                </div>
+
+                <div class="platform-links">
+
                     <a
+                        class="spotify-link"
                         href="https://open.spotify.com/episode/2dORcpzW7rXvR6GcCZeKRg"
                         target="_blank"
                         rel="noopener noreferrer">
+
                         Listen on Spotify &rarr;
+
                     </a>
-                </p>
+
+                </div>
 
             </article>
 
@@ -335,17 +384,25 @@
     </main>
 
 
-    <!-- FOOTER -->
-
     <footer>
 
         <p>
             Tier 1 Dungeons | Making D&D make sense.
         </p>
 
-        <a href="mailto:trevor@tier1dungeons.com">
-            trevor@tier1dungeons.com
-        </a>
+        <p>
+            <a href="mailto:trevor@tier1dungeons.com">
+                trevor@tier1dungeons.com
+            </a>
+        </p>
+
+        <p>
+            <a href="https://anchor.fm/s/11b10d350/podcast/rss"
+               target="_blank"
+               rel="noopener noreferrer">
+                Subscribe via RSS
+            </a>
+        </p>
 
     </footer>
 
